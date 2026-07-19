@@ -206,3 +206,17 @@ This project is open source and available for personal and educational use.
 - [Angular](https://angular.dev/) for the framework
 - [Angular Material](https://material.angular.io/) for the UI component library
 - [Google Fonts / Material Icons](https://fonts.google.com/icons) for the icon set
+
+
+
+## 👥 Credits
+
+Made by:
+
+| | |
+|---|---|
+| **Zaid** | [![GitHub](https://img.shields.io/badge/GitHub-hyphen0009-181717?style=flat&logo=github&logoColor=white)](https://github.com/hyphen0009) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Zaid-0077B5?style=flat&logo=linkedin&logoColor=white)](#) |
+| **Kashish** | [![GitHub](https://img.shields.io/badge/GitHub-kashish360-181717?style=flat&logo=github&logoColor=white)](https://github.com/kashish360) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kashish-0077B5?style=flat&logo=linkedin&logoColor=white)](#) |
+
+---
+⭐ If you found this project useful, consider giving it a star!
